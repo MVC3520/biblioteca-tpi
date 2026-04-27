@@ -1,0 +1,47 @@
+# Dependencias de Node.js (backend y frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Variables de entorno (contienen contraseñas)
+.env
+.env.local
+.env.production
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Carpetas de compilación / caché
+dist/
+build/
+.cache/
+
+# Archivos de sistema de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos de sistema de macOS (por si alguien usa Mac)
+.DS_Store
+
+# Base de datos local (si exportas algo)
+*.sqlite
+*.db
+
+# MongoDB data local
+data/
+
+# Reportes y archivos temporales
+*.tmp
+*.pdf   # opcional: si no quieres subir el informe al repo
+
+# Archivos de cobertura de tests
+coverage/
